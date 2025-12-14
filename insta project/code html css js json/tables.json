@@ -1,0 +1,33 @@
+[
+  {
+    "id": 0,
+    "name" : "Veste Noire",
+    "image": "img/slide 1.jpg",
+    "price": 75.00,
+    "description": "Veste noire élégante en coton biologique."
+
+  },
+  {
+    "id": 1,
+    "name" : "Chemise Blanche",
+    "image": "img/slide 2.jpg",
+    "price": 45.00,
+    "description": "Chemise blanche classique en lin léger."
+
+  },
+  {
+    "id": 2,
+    "name" : "Pantalon Bleu",
+    "image": "img/slide 3.jpg",
+    "price": 60.00,
+    "description": "Pantalon bleu décontracté en denim durable."
+
+  },
+  {
+    "id": 3,
+    "name" : "Robe Rouge",
+    "image": "background 2.jpg",
+    "price": 80.00,
+    "description": "Robe rouge chic en soie naturelle."
+
+  }]

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facturation & Confirmation | MAISON DIUM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="facture.css">
+</head>
+<body>
+    <header>
+        <div class="header-simple">
+            <a href="homepage.html" class="logo">MAISON DIUM</a>
+            <a type="button" href="homepage.html" class="return-home-button">
+                <i class="fa-solid fa-house"></i> Retour à l'accueil
+            </a>
+        </div>
+    </header>
+
+    <main class="main-facture container">
+        
+        <form id="billingForm">
+            <section class="billing-details">
+                <h2><i class="fa-solid fa-circle-user"></i> Vos Informations de Livraison</h2>
+                
+                <div class="form-group">
+                    <label for="name">Nom & Prénom <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required placeholder="">
+                </div>
+                
+                <div class="form-group-group">
+                    <div class="form-group half-width">
+                        <label for="email">Email <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required placeholder="">
+                    </div>
+                    <div class="form-group half-width">
+                        <label for="phone">Numéro de Téléphone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Adresse Complète <span class="required">*</span></label>
+                    <input type="text" id="address" name="address" required placeholder="Numéro, Rue, Ville, Code Postal, Pays">
+                </div>
+            </section>
+
+            <section class="order-summary">
+                
+                <div class="total-screen-display">
+                    <p>TOTAL DE VOTRE COMMANDE</p>
+                    <span id="total-screen-amount">0.00 €</span>
+                </div>
+                
+                <h2><i class="fa-solid fa-receipt"></i> Récapitulatif</h2>
+                <div id="cart-items">
+                    <div class="cart-item" data-price="45.00">
+                        <span>T-Shirt Lino (L)</span>
+                        <span class="item-price">45.00 €</span>
+                    </div>
+                    <div class="cart-item" data-price="89.99">
+                        <span>Pantalon Cargo Black (M)</span>
+                        <span class="item-price">89.99 €</span>
+                    </div>
+                    <div class="cart-item" data-price="15.00">
+                        <span>Chaussettes DIUM</span>
+                        <span class="item-price">15.00 €</span>
+                    </div>
+                </div>
+
+                <div class="order-total">
+                    <p>Sous-Total des Articles : <span id="subtotal">0.00 €</span></p>
+                    <p class="shipping-info">Frais de Livraison : <span id="shipping">10.00 €</span></p>
+                    <hr>
+                    <h3>Total (avec livraison) : <span id="total-amount">0.00 €</span></h3>
+                </div>
+
+                <button type="submit" class="checkout-button">
+                    <i class="fa-solid fa-check-circle"></i> Confirmer la Commande
+                </button>
+                <p class="note">En cliquant sur confirmer, votre commande est enregistrée.</p>
+            </section>
+        </form>
+    </main>
+    
+    <script src="facture.js"></script> 
+</body>
+</html>

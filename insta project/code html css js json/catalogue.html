@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue MAISON DIUM</title>
+    <link rel="stylesheet" href="homestyle.css">
+    <link rel="stylesheet" href="catalogue.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header-simple">
+        <a href="homepage.html" class="return-home-button">
+            <i class="fa-solid fa-house"></i> Retour à l'accueil
+        </a>
+        <h1 class="logo">MAISON DIUM</h1>
+    </header>
+
+    <main class="container">
+        <section class="catalogue-header">
+            <h2>Notre Collection Complète</h2>
+            <p>Sélectionnez les articles et les quantités que vous souhaitez ajouter à votre panier. Cliquez sur un produit pour voir sa description !</p>
+        </section>
+
+        <section id="products-list" class="products-grid">
+        </section>
+
+        <section id="cart-summary" class="cart-summary">
+            <h3><i class="fa-solid fa-cart-shopping"></i> Votre Panier (<span id="cart-count">0</span>)</h3>
+            
+            <div id="cart-items-display" class="cart-items-list">
+                </div>
+            
+            <p class="empty-cart-message">Votre panier est vide.</p>
+
+            <div class="cart-total">
+                <span>Sous-total :</span>
+                <span id="cart-subtotal">0.00 €</span>
+            </div>
+
+            <button id="checkout-button" class="checkout-button" disabled>
+                Passer la commande
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-row">
+            <div class="footer-col">
+                <h4>MAISON DIUM</h4>
+                <p>Créateurs de mode éthique et intemporelle.</p>
+            </div>
+    
+            <div class="footer-col">
+                <h4>Acheter en ligne</h4>
+                <ul>
+                    <li><a href="catalogue.html">Catalogue Complet</a></li>
+                    <li><a href="#panier">Mon Panier</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h4>Aide & Infos</h4>
+                <ul>
+                    <li><a href="#a-propos">À propos de nous</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#livraison">Localisation</a></li>
+                    <li><a href="#mentions">Mentions Légales</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>
+                    <i class="fa-solid fa-phone"></i> +33 1 23 45 67 89
+                </p>
+                <p>
+                    <i class="fa-solid fa-envelope"></i> contact@dium.com
+                </p>
+                <div class="social-icons">
+                    <a href="https://instagram.com/maisondium" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="catalogue.js"></script>
+</body>
+</html>

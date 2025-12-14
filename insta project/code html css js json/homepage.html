@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIUM | Store</title>
+    <link rel="icon" type="image/png" href="icone header.webp"/>
+    <link rel="stylesheet" href="homestyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS du menu mobile : déplacé du HTML vers ici pour garder le code valide */
+        /* NAVBAR */
+        .navbar {
+            background: #333;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        /* BOUTON VÊTEMENTS */
+        .btn-vetements {
+            font-size: 18px;
+            cursor: pointer;
+            padding: 10px 15px;
+            background: #555;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn-vetements:hover {
+            background: #555;
+        }
+
+        /* MENU caché */
+        .menu {
+            background: #555;
+            overflow: hidden;
+            max-height: 0;
+            transition: max-height 0.4s ease;
+        }
+
+        .menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            font-size: 18px;
+            border-bottom: 1px solid #333;
+        }
+
+        .menu a:hover {
+            background: #555;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <h2>MAISON DIUM</h2>
+            <style> .navbar h2 { color: white; } </style>
+            <div class="btn-vetements" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+        </div>
+
+        <div class="menu" id="menu">
+            <a href="#nouveaute">Nouveautés</a>
+            <a href="#panier">Panier</a>
+            <a href="#profil">Profil</a>
+        </div>
+
+        <div class="Top-header">
+            <div class="container">
+                <a href="#logo" class="logo"><img src="img/logo.jpg" alt="Logo"></a>
+                <form class="search-bar">
+                    <div class="search-box">
+                        <select name="categorie" id="categorie">
+                            <option value="all">Toutes les catégories</option>
+                            <option value="sport">Sportif</option>
+                            <option value="classe">Classe</option>
+                            <option value="pantalon">Pantalon</option>
+                        </select>
+                    </div>
+                    <input type="text" name="search" placeholder="Rechercher des produits..." id="search">
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+                <div class="header-icons">
+                    <div class="icon">
+                        <a href="https://maps.app.goo.gl/opkDKHQ1MudHu52BA">
+                            <i class="fa-solid fa-location-dot" style="color: #000000;"></i>
+                            
+                          
+                        </a>
+                    </div>
+                    <div class="icon">
+                        <a href="https://www.instagram.com/maison.dium?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa-brands fa-instagram" style="color: #000000;"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <hr>
+
+
+    <section class="container_slides">
+        <div class="slider_wrapper">
+            <div class="slider">
+                <img id="slide1" src="img/slide 1.jpg" alt="Slides1">
+                <img id="slide2" src="img/slide 2.jpg" alt="Slides2">
+                <img id="slide3" src="img/slide 3.jpg" alt="Slides3">
+            </div>
+
+            <div class="slider_nav">
+                <a href="#slide1"></a>
+                <a href="#slide2"></a>
+                <a href="#slide3"></a>
+            </div>
+        </div>
+    </section>
+    <hr>
+
+
+    <section class="main-content">
+        <div class="container_blocs">
+            <div class="bloc1">
+                <div class="title"><h1>Bienvenue chez MAISON DIUM</h1></div>
+                <a href="catalogue.html" class="catalogue-button">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Voir le Catalogue Complet</span>
+                </a>
+            </div>
+            <div class="bloc2">
+                <a href="#magasin" class="store-location-button">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Trouver notre Magasin</span>
+                </a>
+            </div>
+            <div class="bloc3">
+                <a type="button" href="facture.html" class="cart-button">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Voir mon Panier</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <hr>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-logo">
+                <h3>Maison Dium</h3>
+                <p class="p-footer">Vêtements de qualité, tendance et abordables.</p>
+                <p class="p-copyright">&copy; 2025 Dium. Tous droits réservés.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Acheter en ligne</h4>
+                <ul>
+                    <li><a href="catalogue.html">Catalogue Complet</a></li>
+                    <li><a href="#panier">Mon Panier</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Aide & Infos</h4>
+                <ul>
+                    <li><a href="#a-propos">À propos de nous</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#livraison">Localisation</a></li>
+                    <li><a href="#mentions">Mentions Légales</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>
+                    <i class="fa-solid fa-phone"></i> +33 1 23 45 67 89
+                </p>
+                <p>
+                    <i class="fa-solid fa-envelope"></i> contact@dium.com
+                </p>
+                <div class="social-icons">
+                    <a href="https://instagram.com/maisondium" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Script du menu mobile
+        function toggleMenu() {
+            let menu = document.getElementById("menu");
+
+            menu.style.maxHeight =
+                menu.style.maxHeight === "0px" || menu.style.maxHeight === ""
+                ? "400px"
+                : "0";
+        }
+
+        // Script du SLIDER AUTOMATIQUE
+        const slider = document.querySelector('.slider');
+        const slides = document.querySelectorAll('.slider img');
+        const slideCount = slides.length;
+        let currentSlide = 0; // Index de l'image actuelle (commence à 0)
+
+        function autoSlide() {
+            // Calculer l'index de la prochaine image (boucle après la dernière)
+            currentSlide = (currentSlide + 1) % slideCount;
+
+            // Calculer la position de défilement (index * largeur d'une image)
+            // .offsetWidth est la largeur visible du conteneur du slider
+            const scrollAmount = currentSlide * slider.offsetWidth;
+
+            // Faire défiler
+            slider.scroll({
+                left: scrollAmount,
+                behavior: 'smooth'
+            });
+        }
+
+        // Lancer la fonction toutes les 4000 millisecondes (4 secondes)
+        // Le défilement est fluide grâce à 'scroll-behavior: smooth' dans le CSS
+        setInterval(autoSlide, 4000);
+    </script>
+</body>
+</html>
